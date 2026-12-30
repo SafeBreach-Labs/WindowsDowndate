@@ -60,12 +60,12 @@ P_DELTA_OUTPUT = ctypes.POINTER(DELTA_OUTPUT)
 
 
 ApplyDeltaB = ctypes.windll.msdelta.ApplyDeltaB
-ApplyDeltaB.argstypes = [ctypes.c_int64, DELTA_INPUT, DELTA_INPUT, P_DELTA_OUTPUT]
+ApplyDeltaB.argtypes = [ctypes.c_int64, DELTA_INPUT, DELTA_INPUT, P_DELTA_OUTPUT]
 ApplyDeltaB.restype = wintypes.BOOL
 ApplyDeltaB.errcheck = raise_if_false
 
 DeltaFree = ctypes.windll.msdelta.DeltaFree
-DeltaFree.argstypes = [P_BUFFER]
+DeltaFree.argtypes = [P_BUFFER]
 DeltaFree.restype = wintypes.BOOL
 DeltaFree.errcheck = raise_if_false
 
